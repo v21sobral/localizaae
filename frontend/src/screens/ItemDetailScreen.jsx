@@ -250,7 +250,7 @@ export default function ItemDetailScreen({ item, onBack, onClaim, today: _today 
                     <strong style={{ color: 'var(--color-text)', fontWeight: 500 }}>
                       Privacidade protegida.
                     </strong>{' '}
-                    Seus dados pessoais são coletados apenas no momento da retirada presencial — nunca online.
+                    Seus dados pessoais coletados estão protegidos.
                   </p>
                 </div>
               </div>
