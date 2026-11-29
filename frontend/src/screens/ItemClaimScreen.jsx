@@ -641,7 +641,7 @@ export default function ItemClaimScreen({ item, onComplete, onCancel, today }) {
               </span>
               <span>
                 Ao confirmar, o item será marcado como <strong>Pendente</strong>. A equipe analisará sua
-                solicitação.
+                solicitação. Compareça ao setor responsável para retirada.
               </span>
             </div>
 
